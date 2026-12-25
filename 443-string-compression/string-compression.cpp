@@ -5,7 +5,7 @@ public:
        int index=0;
        while(i<chars.size()){
         char ch=chars[i];
-       int count=0;
+        int count=0;
         while(i<chars.size() && chars[i]==ch){
             count++;
             i++;
@@ -15,11 +15,10 @@ public:
         if(count>1){
             string s=to_string(count);
             for(int j=0;j<s.length();j++){
-            chars[index]=s[j];
-            index++;
+                chars[index]=s[j];
+                index++;
+            }
         }
-        }
-        
        }
        return index;
     }
